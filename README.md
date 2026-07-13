@@ -42,6 +42,7 @@ results/    — raw per-day JSON logs, consolidated results.jsonl, summary CSVs,
 - **Strategies tested:** zero-shot, few-shot (3 fixed examples), Chain-of-Thought, self-consistency (5-sample majority vote), Tree-of-Thought (generate 3 candidates + evaluate), hand-rolled ReAct (Thought/Action/Observation loop with manually-supplied observations), persona/system-prompt variation, prefill-style JSON forcing, and prompt injection attack/defense.
 
 
+Full day-by-day writeup with reasoning behind each result: https://dev.to/mohsin_shafique2686/i-benchmarked-6-prompting-strategies-on-two-models-the-winner-changes-depending-on-which-model-you-162j
 
 ## Stack
 
