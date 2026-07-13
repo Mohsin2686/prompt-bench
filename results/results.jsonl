@@ -1,0 +1,3 @@
+{"id": null, "strategy": "zero-shot", "prompt": "What is 15% of 60?", "response": " To find 15% of 60, you multiply the percentage as a decimal by the number. So,\n\n15/100 * 60 = 0.15 * 60 = 9\n\nSo, 15% of 60 is 9.", "latency_s": 11.14, "tokens": 67}
+{"id": null, "strategy": "zero-shot", "prompt": "What is 15% of 60?", "response": " The result of multiplying 60 by 0.15 (which is the decimal form of 15%) is 9.\n\nSo, 15% of 60 equals 9.", "latency_s": 8.38, "tokens": 46}
+{"id": null, "strategy": "zero-shot", "prompt": "What is 15% of 60?", "response": " The result of calculating 15% (or 0.15 as a decimal) of 60 is 9.00. So, 15% of 60 equals 9.00.", "latency_s": 8.79, "tokens": 49}

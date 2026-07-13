@@ -1,0 +1,8 @@
+strategy,accuracy,avg_latency,avg_tokens,n
+cot,40.0,40.1275,231.6,20
+few-shot,30.0,,,20
+json-openai,100.0,,,20
+json-system,90.0,,,20
+json-user,95.0,,,20
+self-consistency,45.0,213.21750000000003,1288.3,20
+zero-shot,35.0,,,20
